@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.env
+
+# Modelos e dados (pesados)
+*.pt
+*.onnx
+datasets/
+dataset/
+*.heic
+*.avi
+*.mp4
+*.wav
+
+# Java / IDE
+out/
+bin/
+*.class
+*.jar
+.idea/
+*.iml
+.vscode/
+
+# SO
+.DS_Store
+Thumbs.db
+desktop.ini
